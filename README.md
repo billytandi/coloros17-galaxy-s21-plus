@@ -34,23 +34,12 @@ Porting **ColorOS 17.0.1 (Android 17)** from the OnePlus 13 gives this phone a s
 
 ## UI Showcase
 
-> **Screenshots are being added.** The four cards below currently use built-in SVG placeholders so nothing is broken. Drop your real images into [`assets/screenshots/`](assets/screenshots/) using the exact filenames `01_homescreen.png`, `02_quicksettings_torch.png`, `03_camera_4k60.png`, and `04_about_phone.png`, then swap the table as shown in the comment in this README. Instructions: [`assets/screenshots/README.md`](assets/screenshots/README.md).
+Real screenshots captured on the Galaxy S21+ 5G running ColorOS 17.0.1 (Android 17) — no placeholders, no mockups.
 
 | Home Screen | Quick Settings + SenterLevel | Camera UI (4K60 / 0.5×) | About Phone |
 | :---: | :---: | :---: | :---: |
-| <img src="assets/screenshots/placeholder-home.svg" width="200" alt="Home Screen placeholder" /> | <img src="assets/screenshots/placeholder-quicksettings-torch.svg" width="200" alt="Quick Settings and SenterLevel torch slider placeholder" /> | <img src="assets/screenshots/placeholder-camera-4k60.svg" width="200" alt="Camera UI 4K60 placeholder" /> | <img src="assets/screenshots/placeholder-about-phone.svg" width="200" alt="About Phone placeholder" /> |
+| <img src="assets/screenshots/01_homescreen.png" width="200" alt="ColorOS 17 home screen on Galaxy S21+" /> | <img src="assets/screenshots/02_quicksettings_torch.png" width="200" alt="Quick Settings with SenterLevel torch brightness slider" /> | <img src="assets/screenshots/03_camera_4k60.png" width="200" alt="OplusCamera video UI with 4K60 selected" /> | <img src="assets/screenshots/04_about_phone.png" width="200" alt="About phone showing ColorOS 17.0.1 on Samsung Galaxy S21+" /> |
 | **Home Screen** | **Quick Settings + SenterLevel Liquid Glass slider** | **Camera UI — 4K60 & 0.5×** | **About Phone** |
-
-<!--
-  SCREENSHOT SWAP TEMPLATE
-  Replace the placeholder table above with this table once the PNG files are in assets/screenshots/.
-  Keep the same 4-column layout; GitHub renders the images at 200px wide in a table.
-
-| Home Screen | Quick Settings + SenterLevel | Camera UI (4K60 / 0.5×) | About Phone |
-| :---: | :---: | :---: | :---: |
-| <img src="assets/screenshots/01_homescreen.png" width="200" alt="ColorOS 17 home screen on Galaxy S21+" /> | <img src="assets/screenshots/02_quicksettings_torch.png" width="200" alt="Quick Settings with SenterLevel torch brightness slider" /> | <img src="assets/screenshots/03_camera_4k60.png" width="200" alt="OplusCamera video UI with 4K60 selected" /> | <img src="assets/screenshots/04_about_phone.png" width="200" alt="About phone showing ColorOS 17.0.1 and Android 17" /> |
-| **Home Screen** | **Quick Settings + SenterLevel Liquid Glass slider** | **Camera UI — 4K60 & 0.5×** | **About Phone** |
--->
 
 ---
 
