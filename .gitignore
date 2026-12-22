@@ -1,0 +1,46 @@
+# Proprietary / binary payloads — never commit ROM or device blobs
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.so
+*.ko
+*.img
+*.bin
+*.bak
+*.tar
+*.tar.md5
+*.tar.gz
+*.zip
+*.lz4
+*.dex
+*.oat
+
+# Local backups, dumps, and sensitive device data
+efs_backup*
+*_efs*
+backup/
+dumps/
+logs/
+*.log
+*.dmp
+dumpsys_*.txt
+logcat_*.txt
+dmesg_*.txt
+getprop_*.txt
+mountinfo_*.txt
+
+# Build outputs
+build/
+dist/
+__pycache__/
+*.pyc
+*.class
+
+# Local environment
+.env
+*.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-label="Camera UI screenshot placeholder">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1207"/>
+      <stop offset="100%" stop-color="#3a2a0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="1280" rx="40" fill="url(#a)"/>
+  <rect x="40" y="40" width="640" height="1200" rx="28" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.2"/>
+  <text x="360" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#e2e8f0">Camera UI</text>
+  <text x="360" y="592" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#fbbf24">4K60 · 0.5x Ultrawide</text>
+  <text x="360" y="650" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#93c5fd">Drop 03_camera_4k60.png here</text>
+  <text x="360" y="716" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94a3b8">Placeholder · replace with your own screenshot</text>
+</svg>

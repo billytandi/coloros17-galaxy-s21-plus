@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ColorOS 17 on Galaxy S21+ 5G banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071226"/>
+      <stop offset="50%" stop-color="#0d2b4f"/>
+      <stop offset="100%" stop-color="#06281f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="70" r="140" fill="#3b82f6" opacity="0.16"/>
+  <circle cx="180" cy="250" r="150" fill="#10b981" opacity="0.14"/>
+  <rect x="48" y="44" width="1104" height="212" rx="24" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.22"/>
+  <text x="600" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#93c5fd" letter-spacing="3">SAMSUNG GALAXY S21+ 5G · SM-G996B · EXYNOS 2100</text>
+  <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="url(#accent)">ColorOS 17.0.1 on Galaxy S21+</text>
+  <text x="600" y="222" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#e2e8f0">Android 17 · Liquid Glass UI · FlopKernel + KernelSU Next · Reversible camera, audio &amp; thermal fixes</text>
+</svg>
