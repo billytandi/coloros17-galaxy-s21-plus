@@ -13,7 +13,7 @@
 
 **Companion fixes & technical deep-dives:** [`billytandi/s21plus-coloros17-mods`](https://github.com/billytandi/s21plus-coloros17-mods)
 
-**Final docs & research:** [Research Index](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/RESEARCH_INDEX.md) · [Final Handover](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/HANDOVER_FINAL.md) · [Final Status](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/STATUS_FINAL.md) · [Original Bug Research Notes](https://github.com/billytandi/s21plus-coloros17-mods/tree/main/docs/research) · [Backup Manifest & Restore Guide](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/backup-manifest/README.md)
+**Final docs & research:** [Research Index](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/RESEARCH_INDEX.md) · [Final Handover](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/HANDOVER_FINAL.md) · [Final Status](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/STATUS_FINAL.md) · [Original Bug Research Notes](https://github.com/billytandi/s21plus-coloros17-mods/tree/main/docs/research) · [Backup Manifest & Restore Guide](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/backup-manifest/README.md) · [Raw Backup Archive (Release)](https://github.com/billytandi/s21plus-coloros17-mods/releases/tag/final-archive-2026-12-23)
 
 </div>
 
