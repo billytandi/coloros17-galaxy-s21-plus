@@ -109,8 +109,10 @@ These modules only need the scripts and config payloads documented in the repo �
 
 These require **your own device files** and the Python tools in `tools/camera-protobuf-patcher/`:
 
-- **`coloros_camera_audio_fix`** (video recording audio): needs a patched `audio.primary.exynos2100.so` (Thumb-16 patch at `get_rec_format` `0x27998` & `get_rec_multi_mic` `0x279ec`) plus the patched `OplusCamera_patched.apk` and `liboplusmediaplayerservice.so`. No binaries are redistributed.
+- **`coloros_camera_audio_fix`** (video recording audio): needs a patched `audio.primary.exynos2100.so` (Thumb-16 patch at `get_rec_format` `0x27998` & `get_rec_multi_mic` `0x279ec`) plus the patched `OplusCamera_patched.apk` and `liboplusmediaplayerservice.so`. Binaries are not in the git repo; the pre-patched files are in the backup Release (see 4D).
 - **`coloros_camera_60fps_fix`** (4K60 / 1080p60): requires patching your own `libexynoscamera3.so` (branch patch via `patch_4k60.py`) and generating patched `camera_unit_config` + `camera_unit_feature_config.protobuf` via `patch_60fps_cfg.py` / `pb_patch.py`, then installing the module with five payload files.
+
+> **Shortcut:** for the exact Dec 2026 ROM build (SM-G996B / t2s), all seven modules plus patched payloads can be restored directly from the backup Release — see **4D**.
 
 Detailed steps and offsets: see [`docs/AUDIO_HAL_PATCHING.md`](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/AUDIO_HAL_PATCHING.md) and [`docs/CAMERA_60FPS_PROTOBUF.md`](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/CAMERA_60FPS_PROTOBUF.md) in the companion repo.
 
@@ -128,10 +130,34 @@ Expected baseline with all modules active:
 
 - `MOD60=5` (camera 60fps module), `AUDIO=3` (audio fix), `USB_M=2` (USB policy), `VOL_M=2` (volume/mixer)
 - `sched_util_clamp_min=0`, `rt=128`, `max=1024`
+- `debug.sf.enable_hwc_vds=false` and `recording_settings_frame_rate=0` (Screen Recorder Fix)
 - USB audio ports present in `dumpsys media.audio_policy`
 - Linear volume curve visible for `STREAM_MUSIC` speaker
 
 If a module fails to apply, disable it (`touch /data/adb/modules/<module-id>/disable`), reboot, and re-check the module log in `/data/local/tmp/`.
+
+### 4D. Fast path — restore the exact final setup from the backup Release
+
+If you want the **same fully-fixed state** that was audited and backed up on 23 Dec 2026, skip manual patching and restore the raw archive from the companion repo's GitHub Release. This includes all 7 KernelSU modules with already-patched payloads:
+
+1. Download the assets from [Release `final-archive-2026-12-23`](https://github.com/billytandi/s21plus-coloros17-mods/releases/tag/final-archive-2026-12-23):
+   - `kernelsu_modules_final.tar.gz` (244,055,331 bytes, 7 modules)
+   - `sdcard_backup_final.tar.gz` (34 files for `/sdcard/Documents/backup/`)
+   - `disabled_packages_final.txt` (59 disabled packages)
+2. Verify SHA-256 against [`release-assets.sha256.txt`](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/backup-manifest/release-assets.sha256.txt).
+3. Restore via ADB (global namespace):
+   ```bash
+   adb push kernelsu_modules_final.tar.gz /data/local/tmp/
+   adb shell "su -mm -c 'tar -xzf /data/local/tmp/kernelsu_modules_final.tar.gz -C /data/adb'"
+   adb shell "su -mm -c 'rm -f /data/local/tmp/kernelsu_modules_final.tar.gz'"
+   tar -xzf sdcard_backup_final.tar.gz
+   adb push sdcard_backup/. /sdcard/Documents/backup/
+   adb reboot
+   ```
+4. Optionally re-apply the 59 disabled packages from `disabled_packages_final.txt` (`pm disable-user --user 0 <pkg>`), or use `debloat-cn/` in the companion repo.
+5. Run `tools/verify_reboot.sh` and check the §8.2 checklist in [`HANDOVER_FINAL.md`](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/docs/HANDOVER_FINAL.md).
+
+**Compatibility note:** the pre-patched binaries in the Release are tied to the **ColorOS 17.0.1 (PJZ110-based) port build from Dec 2026** on SM-G996B / t2s. If the ROM has since been updated by the author, restore still gives you all scripts/configs, but binary patches (audio HAL, camera HAL, OplusCamera APK) may need to be re-applied with the companion repo's patchers. Full restore/test notes: [`backup-manifest/README.md`](https://github.com/billytandi/s21plus-coloros17-mods/blob/main/backup-manifest/README.md).
 
 ---
 
