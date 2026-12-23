@@ -65,6 +65,8 @@ All fixes are reversible KernelSU Next modules from the companion repo **[billyt
 | **Thermal & Idle Efficiency** | `coloros_thermal_uclamp_fix` v1.0 | Normalizes Exynos `uclamp` (`sched_util_clamp_min` `1024 → 0`): Cortex-X1 idle drops **2912 → 533 MHz**, MIF **1014 → 676 MHz**, SoC **−2–5 °C**, without touching kernel thermal trips. |
 | **5-Level Torch Brightness Control** | `SenterLevel` v1.7 QS Tile | ColorOS-style **Liquid Glass slider** in Quick Settings driving 5 validated sysfs LED steps (**60–200 mA**) to bypass the 1-step HAL torch lock. |
 | **USB-C DAC / AUX Audio Policy** | `coloros_usb_audio_fix` v1.0 | Restores missing USB `devicePort`, routes, and `xi:include` policies so Type-C DAC adapters are recognized. Module is ready and verified in policy dumps; physical DAC listening test pending. |
+| **Screen Recording — Higher Frame Rate / VFR** | `coloros_screenrecord_fix` v1.0 | Switches ColorOS Screen Recorder from the 60 Hz Fixed pacer to Dynamic/VFR (`recording_settings_frame_rate=0`) and keeps `debug.sf.enable_hwc_vds=false`. Live-verified: average **61–62 → 78–83 fps**, scroll **95–119 fps**, **≈2× unique frames**. **Post-reboot verification pending.** **Limitation:** App Drawer blur (`backgroundBlurRadius=180`) still causes **35.4% duplicate frames** and a **1.04 s peak stall**. |
+| **Debloat CN (ColorOS/Oplus/Heytap bloat)** | `debloat-cn` scripts (no module) | Disables 29 additional CN bloat packages via `pm disable-user --user 0`, taking the device from **30 → 59 disabled packages** (`lockassistant` rejected by system, `htms_sandboxed` not installed). Fully reversible with `pm enable --user 0`. |
 
 ### Not Working / Hardware & HAL Limitations
 
